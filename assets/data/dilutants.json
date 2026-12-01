@@ -1,0 +1,45 @@
+[
+  {
+    "code": "ETOH",
+    "label": "ETOH",
+    "ingredientKey": "",
+    "ingredientCas": "",
+    "ingredientName": ""
+  },
+  {
+    "code": "DPG",
+    "label": "DPG",
+    "ingredientKey": "",
+    "ingredientCas": "",
+    "ingredientName": ""
+  },
+  {
+    "code": "IPM",
+    "label": "IPM",
+    "ingredientKey": "",
+    "ingredientCas": "",
+    "ingredientName": ""
+  },
+  {
+    "code": "BB",
+    "label": "BB",
+    "ingredientKey": "",
+    "ingredientCas": "",
+    "ingredientName": ""
+  },
+  {
+    "code": "TEC",
+    "label": "TEC",
+    "ingredientKey": "",
+    "ingredientCas": "",
+    "ingredientName": ""
+  },
+  {
+    "code": "Other",
+    "label": "Other",
+    "ingredientKey": "",
+    "ingredientCas": "",
+    "ingredientName": "",
+    "allowCustom": true
+  }
+]

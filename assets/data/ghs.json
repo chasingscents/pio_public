@@ -1,0 +1,1412 @@
+[
+  {
+    "id": 0,
+    "code": "H200",
+    "statement": "(Obsolete) Unstable explosive."
+  },
+  {
+    "id": 1,
+    "code": "H201",
+    "statement": "(Obsolete) Explosive; mass explosion hazard."
+  },
+  {
+    "id": 2,
+    "code": "H202",
+    "statement": "(Obsolete) Explosive; severe projection hazard."
+  },
+  {
+    "id": 3,
+    "code": "H203",
+    "statement": "(Obsolete) Explosive; fire, blast or projection hazard."
+  },
+  {
+    "id": 4,
+    "code": "H204",
+    "statement": "Fire or projection hazard."
+  },
+  {
+    "id": 5,
+    "code": "H205",
+    "statement": "(Obsolete) May mass explode in fire."
+  },
+  {
+    "id": 6,
+    "code": "H206",
+    "statement": "Fire, blast or projection hazard; increased risk of explosion if desensitizing agent is reduced."
+  },
+  {
+    "id": 7,
+    "code": "H207",
+    "statement": "Fire or projection hazard; increased risk of explosion if desensitizing agent is reduced."
+  },
+  {
+    "id": 8,
+    "code": "H208",
+    "statement": "Fire hazard; increased risk of explosion if desensitizing agent is reduced."
+  },
+  {
+    "id": 9,
+    "code": "H209",
+    "statement": "Explosive."
+  },
+  {
+    "id": 10,
+    "code": "H210",
+    "statement": "Very sensitive."
+  },
+  {
+    "id": 11,
+    "code": "H211",
+    "statement": "Maybe sensitive."
+  },
+  {
+    "id": 12,
+    "code": "H220",
+    "statement": "Extremely flammable gas."
+  },
+  {
+    "id": 13,
+    "code": "H221",
+    "statement": "Flammable gas."
+  },
+  {
+    "id": 14,
+    "code": "H222",
+    "statement": "Extremely flammable aerosol."
+  },
+  {
+    "id": 15,
+    "code": "H223",
+    "statement": "Flammable aerosol."
+  },
+  {
+    "id": 16,
+    "code": "H224",
+    "statement": "Extremely flammable liquid and vapor."
+  },
+  {
+    "id": 17,
+    "code": "H225",
+    "statement": "Highly flammable liquid and vapor."
+  },
+  {
+    "id": 18,
+    "code": "H226",
+    "statement": "Flammable liquid and vapor."
+  },
+  {
+    "id": 19,
+    "code": "H227",
+    "statement": "Combustible liquid."
+  },
+  {
+    "id": 20,
+    "code": "H228",
+    "statement": "Flammable solid."
+  },
+  {
+    "id": 21,
+    "code": "H229",
+    "statement": "Pressurized container: may burst if heated."
+  },
+  {
+    "id": 22,
+    "code": "H230",
+    "statement": "May react explosively even in the absence of air."
+  },
+  {
+    "id": 23,
+    "code": "H231",
+    "statement": "May react explosively even in the absence of air at elevated pressure and/or temperature."
+  },
+  {
+    "id": 24,
+    "code": "H232",
+    "statement": "May ignite spontaneously if exposed to air."
+  },
+  {
+    "id": 25,
+    "code": "H240",
+    "statement": "Heating may cause an explosion."
+  },
+  {
+    "id": 26,
+    "code": "H241",
+    "statement": "Heating may cause a fire or explosion."
+  },
+  {
+    "id": 27,
+    "code": "H242",
+    "statement": "Heating may cause a fire."
+  },
+  {
+    "id": 28,
+    "code": "H250",
+    "statement": "Catches fire spontaneously if exposed to air."
+  },
+  {
+    "id": 29,
+    "code": "H251",
+    "statement": "Self-heating; may catch fire."
+  },
+  {
+    "id": 30,
+    "code": "H252",
+    "statement": "Self-heating in large quantities; may catch fire."
+  },
+  {
+    "id": 31,
+    "code": "H260",
+    "statement": "In contact with water releases flammable gases which may ignite spontaneously."
+  },
+  {
+    "id": 32,
+    "code": "H261",
+    "statement": "In contact with water releases flammable gas."
+  },
+  {
+    "id": 33,
+    "code": "H270",
+    "statement": "May cause or intensify fire; oxidizer."
+  },
+  {
+    "id": 34,
+    "code": "H271",
+    "statement": "May cause fire or explosion; strong oxidizer."
+  },
+  {
+    "id": 35,
+    "code": "H272",
+    "statement": "May intensify fire; oxidizer."
+  },
+  {
+    "id": 36,
+    "code": "H280",
+    "statement": "Contains gas under pressure; may explode if heated."
+  },
+  {
+    "id": 37,
+    "code": "H281",
+    "statement": "Contains refrigerated gas; may cause cryogenic burns or injury."
+  },
+  {
+    "id": 38,
+    "code": "H282",
+    "statement": "Extremely flammable chemical under pressure: may explode if heated."
+  },
+  {
+    "id": 39,
+    "code": "H283",
+    "statement": "Flammable chemical under pressure: may explode if heated."
+  },
+  {
+    "id": 40,
+    "code": "H284",
+    "statement": "Chemical under pressure: may explode if heated."
+  },
+  {
+    "id": 41,
+    "code": "H290",
+    "statement": "May be corrosive to metals."
+  },
+  {
+    "id": 42,
+    "code": "H300",
+    "statement": "Fatal if swallowed."
+  },
+  {
+    "id": 43,
+    "code": "H301",
+    "statement": "Toxic if swallowed."
+  },
+  {
+    "id": 44,
+    "code": "H302",
+    "statement": "Harmful if swallowed."
+  },
+  {
+    "id": 45,
+    "code": "H303",
+    "statement": "May be harmful if swallowed."
+  },
+  {
+    "id": 46,
+    "code": "H304",
+    "statement": "May be fatal if swallowed and enters airways."
+  },
+  {
+    "id": 47,
+    "code": "H305",
+    "statement": "May be harmful if swallowed and enters airways."
+  },
+  {
+    "id": 48,
+    "code": "H310",
+    "statement": "Fatal in contact with skin."
+  },
+  {
+    "id": 49,
+    "code": "H311",
+    "statement": "Toxic in contact with skin."
+  },
+  {
+    "id": 50,
+    "code": "H312",
+    "statement": "Harmful in contact with skin."
+  },
+  {
+    "id": 51,
+    "code": "H313",
+    "statement": "May be harmful in contact with skin."
+  },
+  {
+    "id": 52,
+    "code": "H314",
+    "statement": "Causes severe skin burns and eye damage."
+  },
+  {
+    "id": 53,
+    "code": "H315",
+    "statement": "Causes skin irritation."
+  },
+  {
+    "id": 54,
+    "code": "H316",
+    "statement": "Causes mild skin irritation."
+  },
+  {
+    "id": 55,
+    "code": "H317",
+    "statement": "May cause an allergic skin reaction."
+  },
+  {
+    "id": 56,
+    "code": "H318",
+    "statement": "Causes serious eye damage."
+  },
+  {
+    "id": 57,
+    "code": "H319",
+    "statement": "Causes serious eye irritation."
+  },
+  {
+    "id": 58,
+    "code": "H320",
+    "statement": "Causes eye irritation."
+  },
+  {
+    "id": 59,
+    "code": "H330",
+    "statement": "Fatal if inhaled."
+  },
+  {
+    "id": 60,
+    "code": "H331",
+    "statement": "Toxic if inhaled."
+  },
+  {
+    "id": 61,
+    "code": "H332",
+    "statement": "Harmful if inhaled."
+  },
+  {
+    "id": 62,
+    "code": "H333",
+    "statement": "May be harmful if inhaled."
+  },
+  {
+    "id": 63,
+    "code": "H334",
+    "statement": "May cause allergy or asthma symptoms or breathing difficulties if inhaled."
+  },
+  {
+    "id": 64,
+    "code": "H335",
+    "statement": "May cause respiratory irritation."
+  },
+  {
+    "id": 65,
+    "code": "H336",
+    "statement": "May cause drowsiness or dizziness."
+  },
+  {
+    "id": 66,
+    "code": "H340",
+    "statement": "May cause genetic defects."
+  },
+  {
+    "id": 67,
+    "code": "H341",
+    "statement": "Suspected of causing genetic defects."
+  },
+  {
+    "id": 68,
+    "code": "H350",
+    "statement": "May cause cancer."
+  },
+  {
+    "id": 69,
+    "code": "H350i",
+    "statement": "May cause cancer by inhalation."
+  },
+  {
+    "id": 70,
+    "code": "H351",
+    "statement": "Suspected of causing cancer."
+  },
+  {
+    "id": 71,
+    "code": "H360",
+    "statement": "May damage fertility or the unborn child."
+  },
+  {
+    "id": 72,
+    "code": "H360F",
+    "statement": "May damage fertility."
+  },
+  {
+    "id": 73,
+    "code": "H360D",
+    "statement": "May damage the unborn child."
+  },
+  {
+    "id": 74,
+    "code": "H360FD",
+    "statement": "May damage fertility; May damage the unborn child."
+  },
+  {
+    "id": 75,
+    "code": "H360Fd",
+    "statement": "May damage fertility; Suspected of damaging the unborn child."
+  },
+  {
+    "id": 76,
+    "code": "H360Df",
+    "statement": "May damage the unborn child; Suspected of damaging fertility."
+  },
+  {
+    "id": 77,
+    "code": "H361",
+    "statement": "Suspected of damaging fertility or the unborn child."
+  },
+  {
+    "id": 78,
+    "code": "H361f",
+    "statement": "Suspected of damaging fertility."
+  },
+  {
+    "id": 79,
+    "code": "H361d",
+    "statement": "Suspected of damaging the unborn child."
+  },
+  {
+    "id": 80,
+    "code": "H361fd",
+    "statement": "Suspected of damaging fertility; Suspected of damaging the unborn child."
+  },
+  {
+    "id": 81,
+    "code": "H362",
+    "statement": "May cause harm to breast-fed children."
+  },
+  {
+    "id": 82,
+    "code": "H370",
+    "statement": "Causes damage to organs."
+  },
+  {
+    "id": 83,
+    "code": "H371",
+    "statement": "May cause damage to organs."
+  },
+  {
+    "id": 84,
+    "code": "H372",
+    "statement": "Causes damage to organs through prolonged or repeated exposure."
+  },
+  {
+    "id": 85,
+    "code": "H373",
+    "statement": "May cause damage to organs through prolonged or repeated exposure."
+  },
+  {
+    "id": 86,
+    "code": "H400",
+    "statement": "Very toxic to aquatic life."
+  },
+  {
+    "id": 87,
+    "code": "H401",
+    "statement": "Toxic to aquatic life."
+  },
+  {
+    "id": 88,
+    "code": "H402",
+    "statement": "Harmful to aquatic life."
+  },
+  {
+    "id": 89,
+    "code": "H410",
+    "statement": "Very toxic to aquatic life with long lasting effects."
+  },
+  {
+    "id": 90,
+    "code": "H411",
+    "statement": "Toxic to aquatic life with long lasting effects."
+  },
+  {
+    "id": 91,
+    "code": "H412",
+    "statement": "Harmful to aquatic life with long lasting effects."
+  },
+  {
+    "id": 92,
+    "code": "H413",
+    "statement": "May cause long lasting harmful effects to aquatic life."
+  },
+  {
+    "id": 93,
+    "code": "H420",
+    "statement": "Harms public health and the environment by destroying ozone in the upper atmosphere."
+  },
+  {
+    "id": 94,
+    "code": "H421",
+    "statement": "Harms public health and the environment by contributing to global warming."
+  },
+  {
+    "id": 95,
+    "code": "H300+H310",
+    "statement": "Fatal if swallowed or in contact with skin."
+  },
+  {
+    "id": 96,
+    "code": "H300+H330",
+    "statement": "Fatal if swallowed or if inhaled."
+  },
+  {
+    "id": 97,
+    "code": "H310+H330",
+    "statement": "Fatal in contact with skin or if inhaled."
+  },
+  {
+    "id": 98,
+    "code": "H300+H310+H330",
+    "statement": "Fatal if swallowed, in contact with skin or if inhaled."
+  },
+  {
+    "id": 99,
+    "code": "H301+H311",
+    "statement": "Toxic if swallowed or in contact with skin."
+  },
+  {
+    "id": 100,
+    "code": "H301+H331",
+    "statement": "Toxic if swallowed or if inhaled."
+  },
+  {
+    "id": 101,
+    "code": "H311+H331",
+    "statement": "Toxic in contact with skin or if inhaled."
+  },
+  {
+    "id": 102,
+    "code": "H301+H311+H331",
+    "statement": "Toxic if swallowed, in contact with skin or if inhaled."
+  },
+  {
+    "id": 103,
+    "code": "H302+H312",
+    "statement": "Harmful if swallowed or in contact with skin."
+  },
+  {
+    "id": 104,
+    "code": "H302+H332",
+    "statement": "Harmful if swallowed or if inhaled."
+  },
+  {
+    "id": 105,
+    "code": "H312+H332",
+    "statement": "Harmful in contact with skin or if inhaled."
+  },
+  {
+    "id": 106,
+    "code": "H302+H312+H332",
+    "statement": "Harmful if swallowed, in contact with skin or if inhaled."
+  },
+  {
+    "id": 107,
+    "code": "H303+H313",
+    "statement": "May be harmful if swallowed or in contact with skin."
+  },
+  {
+    "id": 108,
+    "code": "H303+H333",
+    "statement": "May be harmful if swallowed or if inhaled."
+  },
+  {
+    "id": 109,
+    "code": "H313+H333",
+    "statement": "May be harmful in contact with skin or if inhaled."
+  },
+  {
+    "id": 110,
+    "code": "H303+H313+H333",
+    "statement": "May be harmful if swallowed, in contact with skin or if inhaled."
+  },
+  {
+    "id": 111,
+    "code": "H315+H319",
+    "statement": "Causes skin irritation and serious eye irritation."
+  },
+  {
+    "id": 112,
+    "code": "H315+H320",
+    "statement": "Causes skin and eye irritation."
+  },
+  {
+    "id": 113,
+    "code": "P101",
+    "statement": "If medical advice is needed, have product container or label at hand."
+  },
+  {
+    "id": 114,
+    "code": "P102",
+    "statement": "Keep out of reach of children."
+  },
+  {
+    "id": 115,
+    "code": "P103",
+    "statement": "Read carefully and follow all instructions."
+  },
+  {
+    "id": 116,
+    "code": "P201",
+    "statement": "(Obsolete) Obtain special instructions before use."
+  },
+  {
+    "id": 117,
+    "code": "P202",
+    "statement": "(Obsolete) Do not handle until all safety precautions have been read and understood."
+  },
+  {
+    "id": 118,
+    "code": "P203",
+    "statement": "Obtain, read and follow all safety instructions before use."
+  },
+  {
+    "id": 119,
+    "code": "P210",
+    "statement": "Keep away from heat, hot surface, sparks, open flames and other ignition sources. No smoking."
+  },
+  {
+    "id": 120,
+    "code": "P211",
+    "statement": "Do not spray on an open flame or other ignition source."
+  },
+  {
+    "id": 121,
+    "code": "P212",
+    "statement": "Avoid heating under confinement or reduction of the desensitized agent."
+  },
+  {
+    "id": 122,
+    "code": "P220",
+    "statement": "Keep away from clothing and other combustible materials."
+  },
+  {
+    "id": 123,
+    "code": "P221",
+    "statement": "(Obsolete) Take any precaution to avoid mixing with combustibles/..."
+  },
+  {
+    "id": 124,
+    "code": "P222",
+    "statement": "Do not allow contact with air."
+  },
+  {
+    "id": 125,
+    "code": "P223",
+    "statement": "Do not allow contact with water."
+  },
+  {
+    "id": 126,
+    "code": "P230",
+    "statement": "Keep diluted with ..."
+  },
+  {
+    "id": 127,
+    "code": "P231",
+    "statement": "Handle and store contents under inert gas/..."
+  },
+  {
+    "id": 128,
+    "code": "P232",
+    "statement": "Protect from moisture."
+  },
+  {
+    "id": 129,
+    "code": "P233",
+    "statement": "Keep container tightly closed."
+  },
+  {
+    "id": 130,
+    "code": "P234",
+    "statement": "Keep only in original container."
+  },
+  {
+    "id": 131,
+    "code": "P235",
+    "statement": "Keep cool."
+  },
+  {
+    "id": 132,
+    "code": "P236",
+    "statement": "Keep only in original packaging; Division .. in the transport configuration."
+  },
+  {
+    "id": 133,
+    "code": "P240",
+    "statement": "Ground/bond container and receiving equipment."
+  },
+  {
+    "id": 134,
+    "code": "P241",
+    "statement": "Use explosion-proof [electrical/ventilating/lighting/.../] equipment."
+  },
+  {
+    "id": 135,
+    "code": "P242",
+    "statement": "Use only non-sparking tools."
+  },
+  {
+    "id": 136,
+    "code": "P243",
+    "statement": "Take precautionary measures against static discharge."
+  },
+  {
+    "id": 137,
+    "code": "P244",
+    "statement": "Keep valves and fittings free from oil and grease."
+  },
+  {
+    "id": 138,
+    "code": "P250",
+    "statement": "Do not subject to grinding/shock/friction/..."
+  },
+  {
+    "id": 139,
+    "code": "P251",
+    "statement": "Do not pierce or burn, even after use."
+  },
+  {
+    "id": 140,
+    "code": "P260",
+    "statement": "Do not breathe dust/fume/gas/mist/vapors/spray."
+  },
+  {
+    "id": 141,
+    "code": "P261",
+    "statement": "Avoid breathing dust/fume/gas/mist/vapors/spray."
+  },
+  {
+    "id": 142,
+    "code": "P262",
+    "statement": "Do not get in eyes, on skin, or on clothing."
+  },
+  {
+    "id": 143,
+    "code": "P263",
+    "statement": "Avoid contact during pregnancy/while nursing."
+  },
+  {
+    "id": 144,
+    "code": "P264",
+    "statement": "Wash hands [and ...] thoroughly after handling."
+  },
+  {
+    "id": 145,
+    "code": "P265",
+    "statement": "Do not touch eyes."
+  },
+  {
+    "id": 146,
+    "code": "P270",
+    "statement": "Do not eat, drink or smoke when using this product."
+  },
+  {
+    "id": 147,
+    "code": "P271",
+    "statement": "Use only outdoors or in a well-ventilated area."
+  },
+  {
+    "id": 148,
+    "code": "P272",
+    "statement": "Contaminated work clothing should not be allowed out of the workplace."
+  },
+  {
+    "id": 149,
+    "code": "P273",
+    "statement": "Avoid release to the environment."
+  },
+  {
+    "id": 150,
+    "code": "P280",
+    "statement": "Wear protective gloves/protective clothing/eye protection/face protection/hearing protection/..."
+  },
+  {
+    "id": 151,
+    "code": "P281",
+    "statement": "(Obsolete) Use personal protective equipment as required."
+  },
+  {
+    "id": 152,
+    "code": "P282",
+    "statement": "Wear cold insulating gloves and either face shield or eye protection."
+  },
+  {
+    "id": 153,
+    "code": "P283",
+    "statement": "Wear fire resistant or flame retardant clothing."
+  },
+  {
+    "id": 154,
+    "code": "P284",
+    "statement": "[In case of inadequate ventilation] Wear respiratory protection."
+  },
+  {
+    "id": 155,
+    "code": "P285",
+    "statement": "(Obsolete) In case of inadequate ventilation wear respiratory protection."
+  },
+  {
+    "id": 156,
+    "code": "P231+P232",
+    "statement": "Handle and store contents under inert gas/... Protect from moisture."
+  },
+  {
+    "id": 157,
+    "code": "P264+P265",
+    "statement": "Wash hands [and ...] thoroughly after handling. Do not touch eyes."
+  },
+  {
+    "id": 158,
+    "code": "P235+P410",
+    "statement": "(Obsolete) Keep cool. Protect from sunlight."
+  },
+  {
+    "id": 159,
+    "code": "P301",
+    "statement": "IF SWALLOWED:"
+  },
+  {
+    "id": 160,
+    "code": "P302",
+    "statement": "IF ON SKIN:"
+  },
+  {
+    "id": 161,
+    "code": "P303",
+    "statement": "IF ON SKIN (or hair):"
+  },
+  {
+    "id": 162,
+    "code": "P304",
+    "statement": "IF INHALED:"
+  },
+  {
+    "id": 163,
+    "code": "P305",
+    "statement": "IF IN EYES:"
+  },
+  {
+    "id": 164,
+    "code": "P306",
+    "statement": "IF ON CLOTHING:"
+  },
+  {
+    "id": 165,
+    "code": "P307",
+    "statement": "(Obsolete) IF exposed:"
+  },
+  {
+    "id": 166,
+    "code": "P308",
+    "statement": "IF exposed or concerned:"
+  },
+  {
+    "id": 167,
+    "code": "P309",
+    "statement": "(Obsolete) IF exposed or if you feel unwell."
+  },
+  {
+    "id": 168,
+    "code": "P310",
+    "statement": "(Obsolete) Immediately call a POISON CENTER or doctor/physician."
+  },
+  {
+    "id": 169,
+    "code": "P311",
+    "statement": "(Obsolete) Call a POISON CENTER or doctor/..."
+  },
+  {
+    "id": 170,
+    "code": "P312",
+    "statement": "(Obsolete) Call a POISON CENTER or doctor/... if you feel unwell."
+  },
+  {
+    "id": 171,
+    "code": "P313",
+    "statement": "(Obsolete) Get medical advice/attention."
+  },
+  {
+    "id": 172,
+    "code": "P314",
+    "statement": "(Obsolete) Get medical advice/attention if you feel unwell."
+  },
+  {
+    "id": 173,
+    "code": "P315",
+    "statement": "(Obsolete) Get immediate medical advice/attention."
+  },
+  {
+    "id": 174,
+    "code": "P316",
+    "statement": "Get emergency medical help immediately."
+  },
+  {
+    "id": 175,
+    "code": "P317",
+    "statement": "Get medical help."
+  },
+  {
+    "id": 176,
+    "code": "P318",
+    "statement": "If exposed or concerned, get medical advice."
+  },
+  {
+    "id": 177,
+    "code": "P319",
+    "statement": "Get medical help if you feel unwell."
+  },
+  {
+    "id": 178,
+    "code": "P320",
+    "statement": "Specific treatment is urgent (see ... on this label)."
+  },
+  {
+    "id": 179,
+    "code": "P321",
+    "statement": "Specific treatment (see information on this label and safety data sheet)."
+  },
+  {
+    "id": 180,
+    "code": "P322",
+    "statement": "Specific treatment is urgent (see information on the safety data sheet)."
+  },
+  {
+    "id": 181,
+    "code": "P323",
+    "statement": "Specific measures (see information on the safety data sheet)."
+  },
+  {
+    "id": 182,
+    "code": "P330",
+    "statement": "Rinse mouth."
+  },
+  {
+    "id": 183,
+    "code": "P331",
+    "statement": "Do NOT induce vomiting."
+  },
+  {
+    "id": 184,
+    "code": "P332",
+    "statement": "If skin irritation occurs:"
+  },
+  {
+    "id": 185,
+    "code": "P333",
+    "statement": "If skin irritation or rash occurs:"
+  },
+  {
+    "id": 186,
+    "code": "P334",
+    "statement": "Immerse in cool water [or wrap in wet bandages]."
+  },
+  {
+    "id": 187,
+    "code": "P335",
+    "statement": "Brush off loose particles from skin."
+  },
+  {
+    "id": 188,
+    "code": "P336",
+    "statement": "Immediately thaw frosted parts with lukewarm water. Do not rub affected area."
+  },
+  {
+    "id": 189,
+    "code": "P337",
+    "statement": "If eye irritation persists:"
+  },
+  {
+    "id": 190,
+    "code": "P338",
+    "statement": "Remove contact lenses, if present and easy to do. Continue rinsing."
+  },
+  {
+    "id": 191,
+    "code": "P340",
+    "statement": "Remove person to fresh air and keep comfortable for breathing."
+  },
+  {
+    "id": 192,
+    "code": "P341",
+    "statement": "(Obsolete) If breathing is difficult, remove victim to fresh air and keep at rest in a position comfortable for breathing."
+  },
+  {
+    "id": 193,
+    "code": "P342",
+    "statement": "If experiencing respiratory symptoms:"
+  },
+  {
+    "id": 194,
+    "code": "P350",
+    "statement": "(Obsolete) Gently wash with plenty of soap and water."
+  },
+  {
+    "id": 195,
+    "code": "P351",
+    "statement": "Rinse cautiously with water for several minutes."
+  },
+  {
+    "id": 196,
+    "code": "P352",
+    "statement": "Wash with plenty of water/..."
+  },
+  {
+    "id": 197,
+    "code": "P353",
+    "statement": "Rinse skin with water [or shower]."
+  },
+  {
+    "id": 198,
+    "code": "P354",
+    "statement": "Immediately rinse with water for several minutes."
+  },
+  {
+    "id": 199,
+    "code": "P360",
+    "statement": "Rinse immediately contaminated clothing and skin with plenty of water before removing clothes."
+  },
+  {
+    "id": 200,
+    "code": "P361",
+    "statement": "Take off immediately all contaminated clothing."
+  },
+  {
+    "id": 201,
+    "code": "P362",
+    "statement": "Take off contaminated clothing."
+  },
+  {
+    "id": 202,
+    "code": "P363",
+    "statement": "Wash contaminated clothing before reuse."
+  },
+  {
+    "id": 203,
+    "code": "P364",
+    "statement": "And wash it before reuse."
+  },
+  {
+    "id": 204,
+    "code": "P370",
+    "statement": "In case of fire:"
+  },
+  {
+    "id": 205,
+    "code": "P371",
+    "statement": "In case of major fire and large quantities:"
+  },
+  {
+    "id": 206,
+    "code": "P372",
+    "statement": "Explosion risk."
+  },
+  {
+    "id": 207,
+    "code": "P373",
+    "statement": "DO NOT fight fire when fire reaches explosives."
+  },
+  {
+    "id": 208,
+    "code": "P374",
+    "statement": "(Obsolete) Fight fire with normal precautions from a reasonable distance."
+  },
+  {
+    "id": 209,
+    "code": "P375",
+    "statement": "Fight fire remotely due to the risk of explosion."
+  },
+  {
+    "id": 210,
+    "code": "P376",
+    "statement": "Stop leak if safe to do so."
+  },
+  {
+    "id": 211,
+    "code": "P377",
+    "statement": "Leaking gas fire: Do not extinguish, unless leak can be stopped safely."
+  },
+  {
+    "id": 212,
+    "code": "P378",
+    "statement": "Use ... to extinguish."
+  },
+  {
+    "id": 213,
+    "code": "P380",
+    "statement": "Evacuate area."
+  },
+  {
+    "id": 214,
+    "code": "P381",
+    "statement": "In case of leakage, eliminate all ignition sources."
+  },
+  {
+    "id": 215,
+    "code": "P390",
+    "statement": "Absorb spillage to prevent material damage."
+  },
+  {
+    "id": 216,
+    "code": "P391",
+    "statement": "Collect spillage."
+  },
+  {
+    "id": 217,
+    "code": "P301+P310",
+    "statement": "(Obsolete) IF SWALLOWED: Immediately call a POISON CENTER/doctor/..."
+  },
+  {
+    "id": 218,
+    "code": "P301+P312",
+    "statement": "(Obsolete) IF SWALLOWED: Call a POISON CENTER/doctor/... if you feel unwell."
+  },
+  {
+    "id": 219,
+    "code": "P301+P316",
+    "statement": "IF SWALLOWED: Get emergency medical help immediately."
+  },
+  {
+    "id": 220,
+    "code": "P301+P317",
+    "statement": "IF SWALLOWED: Get medical help."
+  },
+  {
+    "id": 221,
+    "code": "P301+P330+P331",
+    "statement": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting."
+  },
+  {
+    "id": 222,
+    "code": "P302+P317",
+    "statement": "(Obsolete) IF ON SKIN: Get medical help."
+  },
+  {
+    "id": 223,
+    "code": "P302+P334",
+    "statement": "IF ON SKIN: Immerse in cool water or wrap in wet bandages."
+  },
+  {
+    "id": 224,
+    "code": "P302+P335+P334",
+    "statement": "Brush off loose particles from skin. Immerse in cool water [or wrap in wet bandages]."
+  },
+  {
+    "id": 225,
+    "code": "P302+P350",
+    "statement": "(Obsolete) IF ON SKIN: Gently wash with plenty of soap and water."
+  },
+  {
+    "id": 226,
+    "code": "P302+P352",
+    "statement": "IF ON SKIN: Wash with plenty of water/..."
+  },
+  {
+    "id": 227,
+    "code": "P302+P361+P354",
+    "statement": "IF ON SKIN: Take off immediately all contaminated clothing. Immediately rinse with water for several minutes."
+  },
+  {
+    "id": 228,
+    "code": "P303+P361+P353",
+    "statement": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water [or shower]."
+  },
+  {
+    "id": 229,
+    "code": "P304+P312",
+    "statement": "(Obsolete) IF INHALED: Call a POISON CENTER/doctor/... if you feel unwell."
+  },
+  {
+    "id": 230,
+    "code": "P304+P317",
+    "statement": "(Obsolete) IF INHALED: Get medical help."
+  },
+  {
+    "id": 231,
+    "code": "P304+P340",
+    "statement": "IF INHALED: Remove person to fresh air and keep comfortable for breathing."
+  },
+  {
+    "id": 232,
+    "code": "P304+P341",
+    "statement": "(Obsolete) IF INHALED: If breathing is difficult, remove victim to fresh air and keep at rest in a position comfortable for breathing."
+  },
+  {
+    "id": 233,
+    "code": "P305+P351+P338",
+    "statement": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do. Continue rinsing."
+  },
+  {
+    "id": 234,
+    "code": "P305+P354+P338",
+    "statement": "IF IN EYES: Immediately rinse with water for several minutes. Remove contact lenses if present and easy to do. Continue rinsing."
+  },
+  {
+    "id": 235,
+    "code": "P306+P360",
+    "statement": "IF ON CLOTHING: Rinse immediately contaminated clothing and skin with plenty of water before removing clothes."
+  },
+  {
+    "id": 236,
+    "code": "P308+P316",
+    "statement": "IF exposed or concerned: Get emergency medical help immediately."
+  },
+  {
+    "id": 237,
+    "code": "P307+P311",
+    "statement": "(Obsolete) IF exposed: Call a POISON CENTER or doctor/physician."
+  },
+  {
+    "id": 238,
+    "code": "P308+P311",
+    "statement": "(Obsolete) IF exposed or concerned: Call a POISON CENTER/doctor/..."
+  },
+  {
+    "id": 239,
+    "code": "P308+P313",
+    "statement": "(Obsolete) IF exposed or concerned: Get medical advice/attention."
+  },
+  {
+    "id": 240,
+    "code": "P309+P311",
+    "statement": "(Obsolete) IF exposed or if you feel unwell: Call a POISON CENTER or doctor/physician."
+  },
+  {
+    "id": 241,
+    "code": "P332+P313",
+    "statement": "(Obsolete) If skin irritation occurs: Get medical advice/attention."
+  },
+  {
+    "id": 242,
+    "code": "P332+P317",
+    "statement": "If skin irritation occurs: Get medical help."
+  },
+  {
+    "id": 243,
+    "code": "P333+P317",
+    "statement": "If skin irritation or rash occurs: Get medical help."
+  },
+  {
+    "id": 244,
+    "code": "P336+P317",
+    "statement": "Immediately thaw frosted parts with lukewarm water. Do not rub affected area. Get medical help."
+  },
+  {
+    "id": 245,
+    "code": "P337+P317",
+    "statement": "If eye irritation persists: Get medical help."
+  },
+  {
+    "id": 246,
+    "code": "P342+P316",
+    "statement": "If experiencing respiratory symptoms: Get emergency medical help immediately."
+  },
+  {
+    "id": 247,
+    "code": "P333+P313",
+    "statement": "(Obsolete) If skin irritation or rash occurs: Get medical advice/attention."
+  },
+  {
+    "id": 248,
+    "code": "P335+P334",
+    "statement": "(Obsolete) Brush off loose particles from skin. Immerse in cool water/wrap in wet bandages."
+  },
+  {
+    "id": 249,
+    "code": "P337+P313",
+    "statement": "(Obsolete) If eye irritation persists: Get medical advice/attention."
+  },
+  {
+    "id": 250,
+    "code": "P342+P311",
+    "statement": "(Obsolete) If experiencing respiratory symptoms: Call a POISON CENTER/doctor/..."
+  },
+  {
+    "id": 251,
+    "code": "P361+P364",
+    "statement": "Take off immediately all contaminated clothing and wash it before reuse."
+  },
+  {
+    "id": 252,
+    "code": "P362+P364",
+    "statement": "Take off contaminated clothing and wash it before reuse."
+  },
+  {
+    "id": 253,
+    "code": "P370+P376",
+    "statement": "In case of fire: Stop leak if safe to do so."
+  },
+  {
+    "id": 254,
+    "code": "P370+P378",
+    "statement": "In case of fire: Use ... to extinguish."
+  },
+  {
+    "id": 255,
+    "code": "P370+P380",
+    "statement": "(Obsolete) In case of fire: Evacuate area."
+  },
+  {
+    "id": 256,
+    "code": "P370+P380+P375",
+    "statement": "In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion."
+  },
+  {
+    "id": 257,
+    "code": "P371+P380+P375",
+    "statement": "In case of major fire and large quantities: Evacuate area. Fight fire remotely due to the risk of explosion."
+  },
+  {
+    "id": 258,
+    "code": "P370+P372+P380+P373",
+    "statement": "In case of fire: Explosion risk. Evacuate area. DO NOT fight fire when fire reaches explosives."
+  },
+  {
+    "id": 259,
+    "code": "P370+P380+P375[+P378]",
+    "statement": "In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion. [Use ... to extinguish]."
+  },
+  {
+    "id": 260,
+    "code": "P401",
+    "statement": "Store in accordance with ..."
+  },
+  {
+    "id": 261,
+    "code": "P402",
+    "statement": "Store in a dry place."
+  },
+  {
+    "id": 262,
+    "code": "P403",
+    "statement": "Store in a well-ventilated place."
+  },
+  {
+    "id": 263,
+    "code": "P404",
+    "statement": "Store in a closed container."
+  },
+  {
+    "id": 264,
+    "code": "P405",
+    "statement": "Store locked up."
+  },
+  {
+    "id": 265,
+    "code": "P406",
+    "statement": "Store in corrosive resistant/... container with a resistant inner liner."
+  },
+  {
+    "id": 266,
+    "code": "P407",
+    "statement": "Maintain air gap between stacks or pallets."
+  },
+  {
+    "id": 267,
+    "code": "P410",
+    "statement": "Protect from sunlight."
+  },
+  {
+    "id": 268,
+    "code": "P411",
+    "statement": "Store at temperatures not exceeding ... °C/... °F."
+  },
+  {
+    "id": 269,
+    "code": "P412",
+    "statement": "Do not expose to temperatures exceeding 50 °C/122 °F."
+  },
+  {
+    "id": 270,
+    "code": "P413",
+    "statement": "Store bulk masses greater than ... kg/... lbs at temperatures not exceeding ... °C/... °F."
+  },
+  {
+    "id": 271,
+    "code": "P420",
+    "statement": "Store separately."
+  },
+  {
+    "id": 272,
+    "code": "P422",
+    "statement": "(Obsolete) Store contents under ..."
+  },
+  {
+    "id": 273,
+    "code": "P402+P404",
+    "statement": "Store in a dry place. Store in a closed container."
+  },
+  {
+    "id": 274,
+    "code": "P403+P233",
+    "statement": "Store in a well-ventilated place. Keep container tightly closed."
+  },
+  {
+    "id": 275,
+    "code": "P403+P235",
+    "statement": "Store in a well-ventilated place. Keep cool."
+  },
+  {
+    "id": 276,
+    "code": "P410+P403",
+    "statement": "Protect from sunlight. Store in a well-ventilated place."
+  },
+  {
+    "id": 277,
+    "code": "P410+P412",
+    "statement": "Protect from sunlight. Do not expose to temperatures exceeding 50 °C/122 °F."
+  },
+  {
+    "id": 278,
+    "code": "P411+P235",
+    "statement": "(Obsolete) Store at temperatures not exceeding ... °C/... °F. Keep cool."
+  },
+  {
+    "id": 279,
+    "code": "P501",
+    "statement": "Dispose of contents/container to ..."
+  },
+  {
+    "id": 280,
+    "code": "P502",
+    "statement": "Refer to manufacturer or supplier for information on recovery or recycling."
+  },
+  {
+    "id": 281,
+    "code": "P503",
+    "statement": "Refer to manufacturer/supplier... for information on disposal/recovery/recycling."
+  }
+]
