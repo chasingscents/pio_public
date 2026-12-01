@@ -351,6 +351,7 @@ import DataDownloadDialog from "@/components/DataDownloadDialog.vue"
 import DilutantSelect from "@/components/DilutantSelect.vue"
 import { useRowReorder } from "@/composables/useRowReorder.js"
 import { useGeneralSettings } from "@/composables/useGeneralSettings.js"
+import bundledAccords from "@/assets/data/accords.json"
 
 const { appCurrency, appCurrencySymbol } = useGeneralSettings()
 
@@ -484,16 +485,18 @@ let accordsLoadVersion = 0
 
 async function loadAccordsJson() {
   const version = ++accordsLoadVersion
+  let loaded = Array.isArray(bundledAccords) ? bundledAccords : []
   try {
     const res = await $fetch("/api/accords")
-    if (version !== accordsLoadVersion) return
-    const loaded = Array.isArray(res) ? res : Array.isArray(res?.accords) ? res.accords : []
-    if (loaded.length) {
-      accordsModel.value = mergeAccords(accordsModel.value, loaded)
-    }
+    if (!Array.isArray(res) && !Array.isArray(res?.accords)) throw new Error("Invalid accords response")
+    loaded = Array.isArray(res) ? res : res.accords
   } catch (err) {
-    // Non-fatal: the table still works with currently loaded/emitted accords.
-    console.warn("Could not load assets/data/accords.json via /api/accords.", err)
+    // Static hosting has no API; use the JSON included in the app build.
+    console.warn("Could not load /api/accords. Using bundled accords.json.", err)
+  }
+  if (version !== accordsLoadVersion) return
+  if (loaded.length) {
+    accordsModel.value = mergeAccords(accordsModel.value, loaded)
   }
 }
 
